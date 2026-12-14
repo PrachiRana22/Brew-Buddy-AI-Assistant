@@ -1,0 +1,1 @@
+topic: offers | text: First-time customers get 15% off their first order with code BREW15 (minimum cart value ₹499). Orders above ₹799 qualify for free pan-India shipping; otherwise a flat ₹60 shipping fee applies.

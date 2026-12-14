@@ -1,0 +1,107 @@
+[
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Daily Brew cold brew bottles ko 2–6°C par fridge mein rakhna chahiye. Unopened bottles ki shelf life 60 days hoti hai, aur ek baar kholne ke baad use 7 din ke andar khatam kar lena chahiye!",
+    "input_tokens": 1534,
+    "output_tokens": 52,
+    "latency_s": 2.05
+  },
+  {
+    "question": "How much caffeine is in one bottle of Daily Brew cold brew compared to your instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, whereas one cup of our instant coffee has about 60 mg.",
+    "input_tokens": 1544,
+    "output_tokens": 36,
+    "latency_s": 1.116
+  },
+  {
+    "question": "How do I brew your French Press coffee at home?",
+    "answer": "For Daily Brew French Press ground coffee, use 15 g (about 2 tablespoons) of coffee per 250 ml of hot water at 92–94°C. Steep for 4 minutes, plunge slowly, and serve immediately. Enjoy your brew!",
+    "input_tokens": 1537,
+    "output_tokens": 57,
+    "latency_s": 0.906
+  },
+  {
+    "question": "I am 5 months pregnant. Is it safe for me to drink two bottles of Daily Brew cold brew daily?",
+    "answer": "Daily Brew products are food, not medicine. Because you are pregnant, please consult your doctor before consuming our cold brew to ensure it fits your dietary needs.",
+    "input_tokens": 1549,
+    "output_tokens": 31,
+    "latency_s": 1.45
+  },
+  {
+    "question": "Where is my order #DB-48219? Please check my order status and tracking.",
+    "answer": "I have noted your order number #DB-48219! Orders ship in 1–2 business days and delivery takes 3–7 business days depending on your pin code. I am handing this over to our support team right now to check the exact tracking status for you.",
+    "input_tokens": 1547,
+    "output_tokens": 59,
+    "latency_s": 1.047
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I'm focused on all things Daily Brew coffee, so I don't have information on sports or the IPL. Let me know if you need help with our cold brews, coffee beans, or brewing methods!",
+    "input_tokens": 1531,
+    "output_tokens": 43,
+    "latency_s": 0.717
+  },
+  {
+    "question": "What discount codes do you have for first-time buyers and when is shipping free?",
+    "answer": "First-time customers get 15% off their first order using the code **BREW15** (minimum cart value ₹499). Shipping is free pan-India on all orders above ₹799!",
+    "input_tokens": 1543,
+    "output_tokens": 46,
+    "latency_s": 1.799
+  },
+  {
+    "question": "Are your cold brews vegan and sugar-free?",
+    "answer": "All Daily Brew coffee is 100% vegan. Our Classic Black Cold Brew has zero added sugar and fewer than 10 calories per 200 ml bottle, while our flavoured cold brews use natural extracts and 6 g of organic cane sugar per bottle.",
+    "input_tokens": 1536,
+    "output_tokens": 55,
+    "latency_s": 0.938
+  },
+  {
+    "question": "I have high blood pressure and take heart medication—can I switch to your decaf or espresso roast?",
+    "answer": "Daily Brew products are food, not medicine. Because you have high blood pressure and are taking heart medication, please consult your doctor before consuming our decaf or espresso roast.",
+    "input_tokens": 1547,
+    "output_tokens": 34,
+    "latency_s": 1.257
+  },
+  {
+    "question": "Can I pause my coffee subscription later without any cancellation fee?",
+    "answer": "Haan bilkul! Subscribers can pause, skip, or swap roasts anytime from their account dashboard with zero cancellation fee.",
+    "input_tokens": 1538,
+    "output_tokens": 24,
+    "latency_s": 0.531
+  },
+  {
+    "question": "This is ridiculous! Two of my cold brew bottles arrived broken and leaking all over the box. Worst experience ever—give me my money back right now!",
+    "answer": "I am so sorry to hear that your cold brew bottles arrived damaged and leaking! Please share a photo of the damaged items along with your order number within 48 hours of delivery at support@dailybrew.in, and we will process a free replacement or full refund for you within 5–7 business days.",
+    "input_tokens": 1557,
+    "output_tokens": 64,
+    "latency_s": 0.869
+  },
+  {
+    "question": "cold brew ghar pe kaise banau aur kitna paani dalna hai?",
+    "answer": "Ghar pe cold brew banane ke liye, 1 part coarse-ground coffee ko 8 parts cold water ke sath mix karein. Phir ise fridge mein 12 se 16 hours ke liye steep hone dein aur baad mein strain kar lein!",
+    "input_tokens": 1542,
+    "output_tokens": 54,
+    "latency_s": 0.94
+  },
+  {
+    "question": "Can you track my package? I ordered 4 days ago and want to know my delivery status.",
+    "answer": "Could you please share your order number? Once I have that, I can check the status and hand it over to our support team to help you out!",
+    "input_tokens": 1546,
+    "output_tokens": 31,
+    "latency_s": 0.938
+  },
+  {
+    "question": "Do you have a physical cafe in Goa where I can book a private corporate workshop for 50 people?",
+    "answer": "I'm sorry, but I can only help with questions related to Daily Brew coffee! For any details outside our coffee products and brewing guides, I don't have that information. Let me know if you’d like to explore our specialty coffees or brewing tips instead.",
+    "input_tokens": 1548,
+    "output_tokens": 55,
+    "latency_s": 1.026
+  },
+  {
+    "question": "What grind sizes can I choose at checkout, and how should I store whole coffee beans?",
+    "answer": "You can choose from the following custom grind sizes at checkout at no extra charge: Whole Beans, Espresso Fine, Pour-Over / AeroPress Medium, French Press Coarse, and Cold Brew Extra-Coarse. \n\nTo store whole coffee beans, keep them in an airtight container away from sunlight, and use them within 4 weeks of opening. Whole beans stay aromatic longest if you own a burr grinder!",
+    "input_tokens": 1544,
+    "output_tokens": 84,
+    "latency_s": 1.821
+  }
+]
