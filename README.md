@@ -2,9 +2,8 @@
 
 ## Links
 
-- **Live app:** [PASTE_STREAMLIT_LINK_HERE]
-- **Demo video:** [PASTE_LOOM_OR_YOUTUBE_LINK_HERE]
-- **GitHub repo:** [PASTE_REPO_LINK_HERE]
+- **Demo video:** https://drive.google.com/drive/folders/1ab1-p9JzzfS8-joHPgnuXTT9U6qvpsb2?usp=sharing
+- **GitHub repo:** https://github.com/PrachiRana22/Brew-Buddy-AI-Assistant
 
 > The live app uses a free Gemini API key. If many people use it at once, the free-tier limit (15 requests/minute) may be reached and you may see an error. Please wait a minute and try again.
 
@@ -22,15 +21,10 @@ This project was built with the help of AI (Google AI Studio / Gemini and Claude
 
 **Laptop view**
 
-![Laptop view](screenshots/laptop.png)
-
-**Phone view**
-
-![Phone view](screenshots/phone.png)
-
-**Benchmark result (Baseline vs. Optimized)**
-
-![Benchmark result](screenshots/benchmark.png)
+![Laptop view](screenshots/1.png) 
+![Laptop view](screenshots/2.png)
+![Laptop view](screenshots/Phone.png)
+![Laptop view](screenshots/3.png)
 
 ## Baseline vs. Optimized
 
@@ -52,9 +46,9 @@ brew-buddy/
 │   ├── questions.txt
 │   └── expected.md
 ├── screenshots/
-│   ├── laptop.png
-│   ├── phone.png
-│   └── benchmark.png
+│   ├── 1.png
+│   ├── 2.png
+│   └── 3.png
 ├── baseline.py
 ├── optimized.py
 ├── compare.py
