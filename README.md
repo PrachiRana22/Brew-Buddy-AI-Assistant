@@ -21,10 +21,10 @@ This project was built with the help of AI (Google AI Studio / Gemini and Claude
 
 **Laptop view**
 
-![Laptop view](screenshots/1.png) 
-![Laptop view](screenshots/2.png)
-![Laptop view](screenshots/Phone.png)
-![Laptop view](screenshots/3.png)
+![Laptop view](screenshots/1.PNG) 
+![Laptop view](screenshots/2.PNG)
+![Laptop view](screenshots/Phone.PNG)
+![Laptop view](screenshots/3.PNG)
 
 ## Baseline vs. Optimized
 
